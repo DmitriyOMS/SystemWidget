@@ -8,6 +8,16 @@
 Температуры, видеокарта и вентиляторы берутся из **Libre Hardware Monitor** (WMI
 `root\LibreHardwareMonitor`), остальное — из самой Windows.
 
+## Скачать
+
+**[⬇ SystemWidget-Setup-1.0.0.exe](https://github.com/DmitriyOMS/SystemWidget/releases/download/v1.0.0/SystemWidget-Setup-1.0.0.exe)** —
+инсталлятор (2 МБ, Windows 10/11, права администратора не нужны) ·
+[руководство пользователя (PDF)](https://github.com/DmitriyOMS/SystemWidget/releases/download/v1.0.0/SystemWidget-Guide.pdf) ·
+[все версии](https://github.com/DmitriyOMS/SystemWidget/releases)
+
+У инсталлятора нет цифровой подписи: если Windows покажет «Windows защитила ваш компьютер»,
+нажмите «Подробнее» → «Выполнить в любом случае».
+
 ## Что где лежит
 
 | Путь | Что там |
