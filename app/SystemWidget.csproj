@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- .NET Framework 4.8 is part of Windows 10/11: the exe needs no runtime of its own. -->
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SystemWidget</RootNamespace>
+    <AssemblyName>SystemWidget</AssemblyName>
+    <ApplicationIcon>..\logo.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+
+    <Version>1.0.0</Version>
+    <Product>Системный виджет</Product>
+    <AssemblyTitle>Системный виджет</AssemblyTitle>
+    <Description>Мониторинг системы на рабочем столе</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Extensions" />
+    <EmbeddedResource Include="..\logo.ico" LogicalName="SystemWidget.logo.ico" />
+  </ItemGroup>
+
+</Project>
