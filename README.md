@@ -22,7 +22,7 @@
 | `build.cmd`, `build.ps1` | Сборка: программа → самопроверка → инсталлятор, журнал в `build.log` |
 | `artifacts/installer/` | Готовый `SystemWidget-Setup-<версия>.exe` |
 | `docs/Техническое описание.md` | Подробное описание: решения, устройство кода, все процессы, проверки, ограничения |
-| `docs/Руководство/` | Руководство пользователя: `.md`, готовый `.pdf` и снимки окон `img/` |
+| `docs/Руководство/` | Руководство пользователя: `.md` и снимки окон `img/`; готовый PDF — в [Releases](https://github.com/DmitriyOMS/SystemWidget/releases) |
 | `tools/guide_to_pdf.py` | Сборка руководства в PDF (Markdown → HTML → PDF через Microsoft Edge) |
 | `logo.svg`, `logo.ico`, `Make-Icon.ps1` | Логотип и сборка значка из него |
 | `SystemWidget.ps1`, `SystemWidget.cmd` | Прежняя версия на PowerShell (больше не развивается) |
@@ -38,7 +38,11 @@
 
 Руководство в PDF: снимки окон — `SystemWidget.exe --check --snapshot docs\Руководство\img`
 (с `SYSTEMWIDGET_DATA`, указывающей на пустую папку, чтобы были настройки по умолчанию),
-затем `python tools/guide_to_pdf.py`.
+затем `python tools/guide_to_pdf.py` (с ключом `--public` — версия для публикации
+без личного логотипа автора, в `artifacts/SystemWidget-Guide.pdf`).
+
+**Скачать готовую программу:** [Releases](https://github.com/DmitriyOMS/SystemWidget/releases) —
+инсталлятор `SystemWidget-Setup-<версия>.exe` и руководство `SystemWidget-Guide.pdf`.
 
 Самопроверка без окна: `SystemWidget.exe --check --report отчёт.txt [--snapshot папка]` —
 собирает все показатели, проверяет основные и (с `--snapshot`) сохраняет картинки
